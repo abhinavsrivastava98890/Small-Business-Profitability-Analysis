@@ -71,6 +71,7 @@ Small-Business-Profitability-Analysis/
 │   ├── clean_data.py                 # Data cleaning and feature extraction
 │   ├── metrics.py                    # Financial formula implementations
 │   └── visualize.py                  # Matplotlib plotting scripts
+├── app.py                            # Interactive Streamlit Analytics Dashboard
 └── README.md
 ```
 
@@ -91,4 +92,9 @@ Small-Business-Profitability-Analysis/
 3. **Open Jupyter Notebook:**
    ```bash
    jupyter notebook notebooks/profitability_analysis.ipynb
+   ```
+
+4. **Launch Interactive Streamlit Dashboard:**
+   ```bash
+   streamlit run app.py
    ```
